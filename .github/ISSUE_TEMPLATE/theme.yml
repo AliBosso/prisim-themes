@@ -1,0 +1,36 @@
+name: Submit a theme
+description: Submit your theme to Prisim Themes Discover.
+title: "[Theme] "
+body:
+  - type: input
+    id: theme_name
+    attributes:
+      label: Theme name
+    validations:
+      required: true
+
+  - type: input
+    id: creator
+    attributes:
+      label: Creator username
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Theme description
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Theme ZIP and screenshots
+      description: Attach your exported ZIP and desktop preview.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Distribution permission
+      options:
+        - label: I have permission to share the included artwork and theme.
+          required: true
