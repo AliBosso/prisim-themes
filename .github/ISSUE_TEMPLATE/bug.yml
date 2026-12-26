@@ -1,0 +1,29 @@
+name: Report a bug
+description: Report a problem with Prisim Themes.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Prisim Themes version
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Describe the problem
+      description: Explain what happened and how to reproduce it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Attach screenshots without personal information.
